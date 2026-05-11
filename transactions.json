@@ -1,0 +1,8 @@
+[
+    {
+        "title": "bonus",
+        "amount": 200.0,
+        "category": "Salary",
+        "transaction_type": "income"
+    }
+]
